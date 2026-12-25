@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyd
+*.dll
+*.lib
+*.exp
+*.obj
+*.exe
+*.pdb
+.cache/
+.pytest_cache/
+build/
+dist/
+*.png
+*.jpg
+*.safetensors
